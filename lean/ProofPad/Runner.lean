@@ -1,0 +1,2 @@
+-- ProofPad Runner: wraps student proofs with tactic restriction
+-- This is a placeholder — will be implemented in Phase 2 (T016)

@@ -1,0 +1,26 @@
+{
+  "id": "modus-ponens",
+  "title": "Modus Ponens",
+  "description": "Given P implies Q and P, prove Q. This is one of the most fundamental rules of logic.",
+  "leanGoal": "theorem modus_ponens (P Q : Prop) (h1 : P → Q) (h2 : P) : Q",
+  "leanImports": [],
+  "difficulty": 2,
+  "allowedTactics": [
+    {
+      "id": "apply",
+      "name": "apply",
+      "description": "If the goal is 'Q' and you have 'h : P → Q', apply h changes the goal to 'P'.",
+      "leanSyntax": "apply",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal by providing exactly the right proof term.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

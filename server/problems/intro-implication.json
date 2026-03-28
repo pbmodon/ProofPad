@@ -1,0 +1,26 @@
+{
+  "id": "intro-implication",
+  "title": "Prove P implies P",
+  "description": "Show that for any proposition P, if P is true, then P is true. This is the simplest possible proof!",
+  "leanGoal": "theorem intro_implication : ∀ (P : Prop), P → P",
+  "leanImports": [],
+  "difficulty": 2,
+  "allowedTactics": [
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Move a hypothesis from the goal into your assumptions. If the goal is 'P → Q', intro gives you 'h : P' and changes the goal to 'Q'.",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal by providing exactly the right proof. If the goal is 'P' and you have 'h : P', then 'exact h' finishes the proof.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}
