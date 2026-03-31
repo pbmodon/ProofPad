@@ -1,0 +1,46 @@
+{
+  "id": "mil-c02s02-neg-add-cancel",
+  "title": "Negative Plus Self Cancels",
+  "description": "Prove that -a + a = 0 using the additive inverse law.",
+  "leanGoal": "example (a : ℝ) : -a + a = 0",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C02S02",
+  "topic": "Proving Identities in Algebraic Structures",
+  "tags": ["rewriting", "algebra", "groups", "inverse"],
+  "allowedTactics": [
+    {
+      "id": "rw-neg-add-cancel",
+      "name": "rw [neg_add_cancel]",
+      "description": "Rewrite using the fact that -a + a = 0.",
+      "leanSyntax": "rewrite [neg_add_cancel]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rw-add-comm",
+      "name": "rw [add_comm]",
+      "description": "Rewrite using commutativity: a + b becomes b + a.",
+      "leanSyntax": "rewrite [add_comm]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

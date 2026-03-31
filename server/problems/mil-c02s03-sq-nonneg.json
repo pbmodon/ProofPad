@@ -1,0 +1,22 @@
+{
+  "id": "mil-c02s03-sq-nonneg",
+  "title": "Squares are Non-negative",
+  "description": "Prove that 2 * a * b ≤ a² + b² for real numbers.",
+  "leanGoal": "example (a b : ℝ) : 2 * a * b ≤ a ^ 2 + b ^ 2",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C02S03",
+  "topic": "Using Theorems and Lemmas",
+  "tags": ["ordering", "squares", "nlinarith"],
+  "allowedTactics": [
+    {
+      "id": "nlinarith",
+      "name": "nlinarith [sq_nonneg (a - b)]",
+      "description": "Nonlinear arithmetic solver. Use the hint that (a - b)² ≥ 0.",
+      "leanSyntax": "nlinarith [sq_nonneg (a - b)]",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

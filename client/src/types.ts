@@ -8,6 +8,17 @@ export interface TacticDefinition {
   argumentType: 'hypothesis' | 'expression' | null;
 }
 
+export interface ProblemSummary {
+  id: string;
+  title: string;
+  description: string;
+  difficulty: number;
+  source?: 'mil' | 'custom';
+  chapter?: string;
+  topic?: string;
+  tags?: string[];
+}
+
 export interface Hypothesis {
   name: string;
   type: string;

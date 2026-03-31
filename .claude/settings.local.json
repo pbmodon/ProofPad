@@ -50,7 +50,26 @@
       "Bash(cd:*)",
       "Bash(npm install:*)",
       "Bash(npx tsc:*)",
-      "Bash(npx vite:*)"
+      "Bash(npx vite:*)",
+      "Bash(ls /c/Users/pbmod/WebstormProjects/proofs/server/problems/*.json)",
+      "Bash(chmod:*)",
+      "Bash(lake update:*)",
+      "Bash(lake -R update)",
+      "Bash(lake build:*)",
+      "Bash(netstat -ano)",
+      "Bash(node:*)",
+      "Bash(taskkill //F //IM lean.exe)",
+      "Bash(lean Scratch.lean)",
+      "Bash(lake env:*)",
+      "Bash(ls:*)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Bash(done)",
+      "Bash(taskkill //F //IM lake.exe)",
+      "Bash(taskkill //F //PID 62220)",
+      "Bash(taskkill //F //PID 23752)",
+      "Bash(taskkill //F //PID 37908)",
+      "Bash(taskkill //F //PID 55932)"
     ]
   }
 }

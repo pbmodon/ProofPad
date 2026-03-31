@@ -1,6 +1,6 @@
 import { readFileSync, readdirSync } from 'fs';
 import { join } from 'path';
-import type { ProofProblem } from '../types.js';
+import type { ProofProblem, ProblemSummary } from '../types.js';
 
 const PROBLEMS_DIR = join(import.meta.dirname, '../../problems');
 
@@ -22,4 +22,25 @@ export function listProblems(): string[] {
   } catch {
     return [];
   }
+}
+
+export function listProblemSummaries(): ProblemSummary[] {
+  const ids = listProblems();
+  const summaries: ProblemSummary[] = [];
+  for (const id of ids) {
+    const problem = loadProblem(id);
+    if (problem) {
+      summaries.push({
+        id: problem.id,
+        title: problem.title,
+        description: problem.description,
+        difficulty: problem.difficulty,
+        source: problem.source,
+        chapter: problem.chapter,
+        topic: problem.topic,
+        tags: problem.tags,
+      });
+    }
+  }
+  return summaries;
 }

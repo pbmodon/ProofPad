@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s01-fn-ub-add",
+  "title": "Sum of Bounded Functions",
+  "description": "If f is bounded above by a and g is bounded above by b, then f + g is bounded above by a + b.",
+  "leanGoal": "example (f g : ℝ → ℝ) (a b : ℝ) (hf : ∀ x, f x ≤ a) (hg : ∀ x, g x ≤ b) : ∀ x, f x + g x ≤ a + b",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C03S01",
+  "topic": "Implication and the Universal Quantifier",
+  "tags": ["logic", "universal", "functions", "bounds"],
+  "allowedTactics": [
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Introduce a universally quantified variable or implication hypothesis.",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "linarith-bounds",
+      "name": "linarith [hf x, hg x]",
+      "description": "Use linear arithmetic with the bounds on f and g at the introduced point x.",
+      "leanSyntax": "linarith [hf x, hg x]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-add-le-add",
+      "name": "exact add_le_add (hf x) (hg x)",
+      "description": "Directly combine the two bounds using add_le_add.",
+      "leanSyntax": "exact add_le_add (hf x) (hg x)",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

@@ -92,7 +92,12 @@ export function ProofWorkspace({
         <TacticPalette tactics={allowedTactics} />
         <ProofSequence
           steps={steps}
+          allowedTactics={allowedTactics}
           selectedStepIndex={selectedStepIndex}
+          initialState={initialState}
+          proofStates={proofStates}
+          isComplete={isComplete}
+          isProcessing={isProcessing}
           onStepClick={setSelectedStep}
           onRemoveStep={removeTactic}
         />

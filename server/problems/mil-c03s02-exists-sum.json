@@ -1,0 +1,30 @@
+{
+  "id": "mil-c03s02-exists-sum",
+  "title": "Existential Witness: Sum",
+  "description": "Prove that there exists an x such that x + 3 = 10 by providing the witness x = 7.",
+  "leanGoal": "example : ∃ x : ℝ, x + 3 = 10",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S02",
+  "topic": "The Existential Quantifier",
+  "tags": ["logic", "existential", "witness"],
+  "allowedTactics": [
+    {
+      "id": "use-7",
+      "name": "use 7",
+      "description": "Provide the witness x = 7 for the existential statement.",
+      "leanSyntax": "use 7",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "norm-num",
+      "name": "norm_num",
+      "description": "Automatically verify numeric computations like 7 + 3 = 10.",
+      "leanSyntax": "norm_num",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

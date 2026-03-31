@@ -1,0 +1,54 @@
+{
+  "id": "mil-c03s05-by-cases",
+  "title": "Case Split on Inequality",
+  "description": "Prove that |a| = a or |a| = -a by splitting on whether a ≥ 0.",
+  "leanGoal": "example (a : ℝ) : |a| = a ∨ |a| = -a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 4,
+  "source": "mil",
+  "chapter": "C03S05",
+  "topic": "Disjunction",
+  "tags": ["logic", "disjunction", "abs", "by_cases"],
+  "allowedTactics": [
+    {
+      "id": "by-cases",
+      "name": "by_cases h : 0 ≤ a",
+      "description": "Split into two cases: h : 0 ≤ a and h : ¬(0 ≤ a).",
+      "leanSyntax": "by_cases h : 0 ≤ a",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "left",
+      "name": "left",
+      "description": "Choose the left disjunct.",
+      "leanSyntax": "left",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "description": "Choose the right disjunct.",
+      "leanSyntax": "right",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-abs-of-nonneg",
+      "name": "exact abs_of_nonneg h",
+      "description": "When 0 ≤ a, |a| = a.",
+      "leanSyntax": "exact abs_of_nonneg h",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-abs-of-neg",
+      "name": "exact abs_of_neg (not_le.mp h)",
+      "description": "When ¬(0 ≤ a), meaning a < 0, |a| = -a.",
+      "leanSyntax": "exact abs_of_neg (not_le.mp h)",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

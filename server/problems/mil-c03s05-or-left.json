@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s05-or-left",
+  "title": "Disjunction: Left Introduction",
+  "description": "Given a proof of P, prove P ∨ Q by choosing the left side.",
+  "leanGoal": "example (P Q : Prop) (hp : P) : P ∨ Q",
+  "leanImports": [],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C03S05",
+  "topic": "Disjunction",
+  "tags": ["logic", "disjunction", "left", "right"],
+  "allowedTactics": [
+    {
+      "id": "left",
+      "name": "left",
+      "description": "Choose the left side of a disjunction P ∨ Q, changing the goal to P.",
+      "leanSyntax": "left",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "description": "Choose the right side of a disjunction P ∨ Q, changing the goal to Q.",
+      "leanSyntax": "right",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal by providing exactly the right proof.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

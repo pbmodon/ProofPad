@@ -1,0 +1,30 @@
+{
+  "id": "mil-c03s04-and-intro",
+  "title": "Conjunction Introduction",
+  "description": "Given proofs of P and Q, prove P ∧ Q.",
+  "leanGoal": "example (P Q : Prop) (hp : P) (hq : Q) : P ∧ Q",
+  "leanImports": [],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S04",
+  "topic": "Conjunction and Iff",
+  "tags": ["logic", "conjunction", "constructor"],
+  "allowedTactics": [
+    {
+      "id": "constructor",
+      "name": "constructor",
+      "description": "Split a conjunction goal P ∧ Q into two subgoals: prove P, then prove Q.",
+      "leanSyntax": "constructor",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal by providing exactly the right proof term.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

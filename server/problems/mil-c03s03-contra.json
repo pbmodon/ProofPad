@@ -1,0 +1,30 @@
+{
+  "id": "mil-c03s03-contra",
+  "title": "Proof by Contradiction",
+  "description": "Prove that if a < b then ¬(b < a) using contradiction.",
+  "leanGoal": "example (a b : ℝ) (h : a < b) : ¬(b < a)",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C03S03",
+  "topic": "Negation",
+  "tags": ["logic", "negation", "contradiction"],
+  "allowedTactics": [
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Introduce the hypothesis b < a (since ¬P means P → False).",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "linarith",
+      "name": "linarith",
+      "description": "Derive a contradiction from the two inequalities a < b and b < a.",
+      "leanSyntax": "linarith",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

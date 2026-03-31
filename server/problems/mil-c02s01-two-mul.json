@@ -1,0 +1,22 @@
+{
+  "id": "mil-c02s01-two-mul",
+  "title": "Two Times a Number",
+  "description": "Prove that 2 * a = a + a for real numbers.",
+  "leanGoal": "example (a : ℝ) : 2 * a = a + a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S01",
+  "topic": "Calculating",
+  "tags": ["rewriting", "algebra", "arithmetic"],
+  "allowedTactics": [
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

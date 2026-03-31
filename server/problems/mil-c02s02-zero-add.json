@@ -1,0 +1,38 @@
+{
+  "id": "mil-c02s02-zero-add",
+  "title": "Zero is Left Identity",
+  "description": "Prove that 0 + a = a using the zero_add rewrite rule, then close with reflexivity.",
+  "leanGoal": "example (a : ℝ) : 0 + a = a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S02",
+  "topic": "Proving Identities in Algebraic Structures",
+  "tags": ["rewriting", "algebra", "identity"],
+  "allowedTactics": [
+    {
+      "id": "rw-zero-add",
+      "name": "rw [zero_add]",
+      "description": "Rewrite using the fact that 0 + a = a.",
+      "leanSyntax": "rewrite [zero_add]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

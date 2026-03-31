@@ -4,7 +4,11 @@
   "description": "Given P implies Q and P, prove Q. This is one of the most fundamental rules of logic.",
   "leanGoal": "theorem modus_ponens (P Q : Prop) (h1 : P → Q) (h2 : P) : Q",
   "leanImports": [],
-  "difficulty": 2,
+  "difficulty": 1,
+  "source": "custom",
+  "chapter": "Tutorial",
+  "topic": "Getting Started",
+  "tags": ["logic", "implication", "apply", "exact"],
   "allowedTactics": [
     {
       "id": "apply",

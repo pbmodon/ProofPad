@@ -1,0 +1,30 @@
+{
+  "id": "mil-c02s03-add-le-add",
+  "title": "Addition Preserves Inequality",
+  "description": "Given a ≤ b and c ≤ d, prove that a + c ≤ b + d.",
+  "leanGoal": "example (a b c d : ℝ) (hab : a ≤ b) (hcd : c ≤ d) : a + c ≤ b + d",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C02S03",
+  "topic": "Using Theorems and Lemmas",
+  "tags": ["ordering", "addition", "apply"],
+  "allowedTactics": [
+    {
+      "id": "linarith",
+      "name": "linarith",
+      "description": "Proves linear arithmetic goals from hypotheses.",
+      "leanSyntax": "linarith",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-add-le-add",
+      "name": "exact add_le_add hab hcd",
+      "description": "Apply the lemma that addition preserves ≤ on both sides.",
+      "leanSyntax": "exact add_le_add hab hcd",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

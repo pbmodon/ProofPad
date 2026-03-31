@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s01-monotone-comp",
+  "title": "Composition of Monotone Functions",
+  "description": "If f and g are both monotone (order-preserving), then their composition f ∘ g is also monotone.",
+  "leanGoal": "example (f g : ℝ → ℝ) (mf : Monotone f) (mg : Monotone g) : Monotone (fun x => f (g x))",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C03S01",
+  "topic": "Implication and the Universal Quantifier",
+  "tags": ["logic", "universal", "monotone", "composition"],
+  "allowedTactics": [
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Introduce variables and hypotheses from the goal.",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "apply",
+      "name": "apply",
+      "description": "Apply a hypothesis to reduce the current goal.",
+      "leanSyntax": "apply",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal with the exact proof term.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

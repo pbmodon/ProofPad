@@ -37,6 +37,7 @@ coverage/
 lean/build/
 lean/.lake/
 lean/lake-packages/
+lean/Scratch.lean
 
 # Misc
 *.tmp

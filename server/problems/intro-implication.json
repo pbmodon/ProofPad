@@ -4,7 +4,11 @@
   "description": "Show that for any proposition P, if P is true, then P is true. This is the simplest possible proof!",
   "leanGoal": "theorem intro_implication : ∀ (P : Prop), P → P",
   "leanImports": [],
-  "difficulty": 2,
+  "difficulty": 1,
+  "source": "custom",
+  "chapter": "Tutorial",
+  "topic": "Getting Started",
+  "tags": ["logic", "implication", "intro", "exact"],
   "allowedTactics": [
     {
       "id": "intro",

@@ -1,0 +1,46 @@
+{
+  "id": "mil-c03s05-or-symm",
+  "title": "Disjunction is Symmetric",
+  "description": "Prove that P ∨ Q implies Q ∨ P by case analysis.",
+  "leanGoal": "example (P Q : Prop) (h : P ∨ Q) : Q ∨ P",
+  "leanImports": [],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C03S05",
+  "topic": "Disjunction",
+  "tags": ["logic", "disjunction", "cases", "symmetry"],
+  "allowedTactics": [
+    {
+      "id": "rcases",
+      "name": "rcases h with hp | hq",
+      "description": "Split the hypothesis h : P ∨ Q into two cases: hp : P or hq : Q.",
+      "leanSyntax": "rcases h with hp | hq",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "left",
+      "name": "left",
+      "description": "Choose the left side of Q ∨ P, changing the goal to Q.",
+      "leanSyntax": "left",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "description": "Choose the right side of Q ∨ P, changing the goal to P.",
+      "leanSyntax": "right",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close the goal with the exact proof.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

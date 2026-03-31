@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s02-exists-sq",
+  "title": "Existential: Perfect Square",
+  "description": "Prove that there exists a number whose square equals 4.",
+  "leanGoal": "example : ∃ x : ℝ, x ^ 2 = 4",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S02",
+  "topic": "The Existential Quantifier",
+  "tags": ["logic", "existential", "squares"],
+  "allowedTactics": [
+    {
+      "id": "use-2",
+      "name": "use 2",
+      "description": "Provide the witness x = 2.",
+      "leanSyntax": "use 2",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "use-neg2",
+      "name": "use -2",
+      "description": "Provide the witness x = -2.",
+      "leanSyntax": "use -2",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "norm-num",
+      "name": "norm_num",
+      "description": "Verify the numeric computation.",
+      "leanSyntax": "norm_num",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

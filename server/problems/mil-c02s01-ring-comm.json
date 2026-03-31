@@ -1,0 +1,22 @@
+{
+  "id": "mil-c02s01-ring-comm",
+  "title": "Commutativity of Multiplication",
+  "description": "Show that c * b * a = b * (a * c) using rewriting rules for multiplication.",
+  "leanGoal": "example (a b c : ℝ) : c * b * a = b * (a * c)",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S01",
+  "topic": "Calculating",
+  "tags": ["rewriting", "algebra", "multiplication"],
+  "allowedTactics": [
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings. Handles rearranging multiplication and addition.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

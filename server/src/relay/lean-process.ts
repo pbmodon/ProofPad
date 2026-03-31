@@ -5,6 +5,20 @@ import { EventEmitter } from 'events';
 // Use process.cwd() to get correct WSL path (import.meta.dirname gives Windows paths on /mnt/c)
 const LEAN_PROJECT_DIR = resolve(join(process.cwd(), '../lean'));
 
+/** Convert an OS path to a proper file:// URI (handles Windows drive letters) */
+function pathToFileUri(p: string): string {
+  const normalized = p.replace(/\\/g, '/');
+  // Windows: C:/... needs file:///C:/...
+  if (/^[A-Za-z]:/.test(normalized)) {
+    return `file:///${normalized}`;
+  }
+  // Unix: /foo/bar needs file:///foo/bar
+  return `file://${normalized}`;
+}
+
+export const LEAN_PROJECT_PATH = LEAN_PROJECT_DIR;
+export const LEAN_PROJECT_URI = pathToFileUri(LEAN_PROJECT_DIR);
+
 export interface LeanProcessEvents {
   ready: [];
   message: [data: object];
@@ -29,8 +43,9 @@ export class LeanProcess extends EventEmitter<LeanProcessEvents> {
 
   async start(): Promise<void> {
     return new Promise((resolve, reject) => {
-      console.log(`[Lean] Spawning lean --server in: ${LEAN_PROJECT_DIR}`);
-      this.process = spawn('lean', ['--server'], {
+      // Use `lake serve` to launch Lean with correct Lake environment (search paths for Mathlib etc.)
+      console.log(`[Lean] Spawning lake serve in: ${LEAN_PROJECT_DIR}`);
+      this.process = spawn('lake', ['serve'], {
         cwd: LEAN_PROJECT_DIR,
         stdio: ['pipe', 'pipe', 'pipe'],
       });
@@ -40,10 +55,9 @@ export class LeanProcess extends EventEmitter<LeanProcessEvents> {
       });
 
       this.process.stderr!.on('data', (chunk: Buffer) => {
-        const text = chunk.toString();
-        // Lean outputs progress info on stderr — ignore unless it's an actual error
-        if (text.includes('error') || text.includes('Error')) {
-          this.emit('error', new Error(text));
+        const text = chunk.toString().trim();
+        if (text) {
+          console.log(`[Lean stderr] ${text}`);
         }
       });
 
@@ -61,8 +75,8 @@ export class LeanProcess extends EventEmitter<LeanProcessEvents> {
       this.sendRequest('initialize', {
         processId: process.pid,
         capabilities: {},
-        rootUri: `file://${LEAN_PROJECT_DIR}`,
-        workspaceFolders: [{ uri: `file://${LEAN_PROJECT_DIR}`, name: 'proofpad' }],
+        rootUri: LEAN_PROJECT_URI,
+        workspaceFolders: [{ uri: LEAN_PROJECT_URI, name: 'proofpad' }],
       }).then(() => {
         // Send initialized notification
         this.sendNotification('initialized', {});

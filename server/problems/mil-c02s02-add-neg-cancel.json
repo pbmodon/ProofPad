@@ -1,0 +1,54 @@
+{
+  "id": "mil-c02s02-add-neg-cancel",
+  "title": "Additive Inverse Cancellation",
+  "description": "Prove that a + b + -b = a by rewriting step by step with associativity and inverse laws.",
+  "leanGoal": "theorem add_neg_cancel_right (a b : ℝ) : a + b + -b = a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C02S02",
+  "topic": "Proving Identities in Algebraic Structures",
+  "tags": ["rewriting", "algebra", "groups"],
+  "allowedTactics": [
+    {
+      "id": "rw-add-assoc",
+      "name": "rw [add_assoc]",
+      "description": "Rewrite using associativity: (a + b) + c becomes a + (b + c).",
+      "leanSyntax": "rewrite [add_assoc]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rw-add-neg-cancel",
+      "name": "rw [add_neg_cancel]",
+      "description": "Rewrite using the fact that b + -b = 0.",
+      "leanSyntax": "rewrite [add_neg_cancel]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rw-add-zero",
+      "name": "rw [add_zero]",
+      "description": "Rewrite using the fact that a + 0 = a.",
+      "leanSyntax": "rewrite [add_zero]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

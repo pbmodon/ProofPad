@@ -17,6 +17,21 @@ export interface ProofProblem {
   leanImports: string[];
   difficulty: number;
   allowedTactics: TacticDefinition[];
+  source?: 'mil' | 'custom';
+  chapter?: string;
+  topic?: string;
+  tags?: string[];
+}
+
+export interface ProblemSummary {
+  id: string;
+  title: string;
+  description: string;
+  difficulty: number;
+  source?: 'mil' | 'custom';
+  chapter?: string;
+  topic?: string;
+  tags?: string[];
 }
 
 // === Proof State ===

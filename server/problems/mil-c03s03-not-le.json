@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s03-not-le",
+  "title": "Not Less-or-Equal Means Greater",
+  "description": "Prove that if ¬(a ≤ b) then b < a.",
+  "leanGoal": "example (a b : ℝ) (h : ¬(a ≤ b)) : b < a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C03S03",
+  "topic": "Negation",
+  "tags": ["logic", "negation", "ordering", "push_neg"],
+  "allowedTactics": [
+    {
+      "id": "push-neg-at",
+      "name": "push_neg at h",
+      "description": "Push the negation through ≤ to get b < a as a hypothesis.",
+      "leanSyntax": "push_neg at h",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close the goal with the exact hypothesis.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    },
+    {
+      "id": "linarith",
+      "name": "linarith",
+      "description": "Solve by linear arithmetic.",
+      "leanSyntax": "linarith",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

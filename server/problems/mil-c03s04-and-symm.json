@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s04-and-symm",
+  "title": "Conjunction is Symmetric",
+  "description": "Prove that P ∧ Q implies Q ∧ P by destructuring and reconstructing.",
+  "leanGoal": "example (P Q : Prop) (h : P ∧ Q) : Q ∧ P",
+  "leanImports": [],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S04",
+  "topic": "Conjunction and Iff",
+  "tags": ["logic", "conjunction", "symmetry"],
+  "allowedTactics": [
+    {
+      "id": "obtain",
+      "name": "obtain ⟨hp, hq⟩ := h",
+      "description": "Destructure h : P ∧ Q into separate hypotheses hp : P and hq : Q.",
+      "leanSyntax": "obtain ⟨hp, hq⟩ := h",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "constructor",
+      "name": "constructor",
+      "description": "Split the conjunction goal Q ∧ P into two subgoals.",
+      "leanSyntax": "constructor",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal with the exact proof.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

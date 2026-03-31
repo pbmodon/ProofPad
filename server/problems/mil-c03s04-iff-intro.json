@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s04-iff-intro",
+  "title": "If and Only If",
+  "description": "Prove P ↔ P (every proposition is equivalent to itself).",
+  "leanGoal": "example (P : Prop) : P ↔ P",
+  "leanImports": [],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S04",
+  "topic": "Conjunction and Iff",
+  "tags": ["logic", "iff", "reflexivity"],
+  "allowedTactics": [
+    {
+      "id": "constructor",
+      "name": "constructor",
+      "description": "Split P ↔ P into two implications: P → P and P → P.",
+      "leanSyntax": "constructor",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Introduce a hypothesis from an implication.",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close the goal with the exact proof term.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

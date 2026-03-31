@@ -1,0 +1,38 @@
+{
+  "id": "mil-c02s02-mul-distrib",
+  "title": "Left Distributivity",
+  "description": "Prove that a * (b + c) = a * b + a * c using the distributive law, then close with reflexivity.",
+  "leanGoal": "example (a b c : ℝ) : a * (b + c) = a * b + a * c",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S02",
+  "topic": "Proving Identities in Algebraic Structures",
+  "tags": ["rewriting", "algebra", "distributivity"],
+  "allowedTactics": [
+    {
+      "id": "rw-mul-add",
+      "name": "rw [mul_add]",
+      "description": "Rewrite using left distributivity: a * (b + c) becomes a * b + a * c.",
+      "leanSyntax": "rewrite [mul_add]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

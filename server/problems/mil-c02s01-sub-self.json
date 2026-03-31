@@ -1,0 +1,38 @@
+{
+  "id": "mil-c02s01-sub-self",
+  "title": "Subtraction Self-Cancellation",
+  "description": "Prove that a - a = 0 using rewriting, then close with reflexivity.",
+  "leanGoal": "example (a : ℝ) : a - a = 0",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S01",
+  "topic": "Calculating",
+  "tags": ["rewriting", "algebra", "subtraction"],
+  "allowedTactics": [
+    {
+      "id": "rw-sub-self",
+      "name": "rw [sub_self]",
+      "description": "Rewrite using the fact that a - a = 0.",
+      "leanSyntax": "rewrite [sub_self]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

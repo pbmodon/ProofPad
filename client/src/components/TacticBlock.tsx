@@ -35,6 +35,7 @@ export function TacticBlock({ tactic, isDragging, showDescription = true }: Tact
 
 interface AppliedTacticBlockProps {
   tacticId: string;
+  displayName?: string;
   argument: string | null;
   isValid: boolean;
   errorMessage: string | null;
@@ -46,6 +47,7 @@ interface AppliedTacticBlockProps {
 
 export function AppliedTacticBlock({
   tacticId,
+  displayName,
   argument,
   isValid,
   errorMessage,
@@ -54,7 +56,8 @@ export function AppliedTacticBlock({
   onClick,
   onRemove,
 }: AppliedTacticBlockProps) {
-  const displayText = argument ? `${tacticId} ${argument}` : tacticId;
+  const name = displayName ?? tacticId;
+  const displayText = argument ? `${name} ${argument}` : name;
 
   return (
     <div

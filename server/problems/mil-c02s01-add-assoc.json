@@ -1,0 +1,38 @@
+{
+  "id": "mil-c02s01-add-assoc",
+  "title": "Associativity of Addition",
+  "description": "Prove that (a + b) + c = a + (b + c) using rewriting, then close with reflexivity.",
+  "leanGoal": "example (a b c : ℝ) : a + b + c = a + (b + c)",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S01",
+  "topic": "Calculating",
+  "tags": ["rewriting", "algebra", "addition"],
+  "allowedTactics": [
+    {
+      "id": "rw-add-assoc",
+      "name": "rw [add_assoc]",
+      "description": "Rewrite using associativity of addition: (a + b) + c becomes a + (b + c).",
+      "leanSyntax": "rewrite [add_assoc]",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "rfl",
+      "name": "rfl",
+      "description": "Close a goal when both sides are identical (reflexivity).",
+      "leanSyntax": "rfl",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

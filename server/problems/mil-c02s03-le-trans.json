@@ -1,0 +1,30 @@
+{
+  "id": "mil-c02s03-le-trans",
+  "title": "Transitivity of ≤",
+  "description": "Given a ≤ b and b ≤ c, prove a ≤ c using transitivity or linarith.",
+  "leanGoal": "example (a b c : ℝ) (hab : a ≤ b) (hbc : b ≤ c) : a ≤ c",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C02S03",
+  "topic": "Using Theorems and Lemmas",
+  "tags": ["ordering", "transitivity", "apply"],
+  "allowedTactics": [
+    {
+      "id": "linarith",
+      "name": "linarith",
+      "description": "Proves linear arithmetic goals from hypotheses. Handles ≤, <, =, ≥, > on numbers.",
+      "leanSyntax": "linarith",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-le-trans",
+      "name": "exact le_trans hab hbc",
+      "description": "Directly apply transitivity of ≤ with both hypotheses.",
+      "leanSyntax": "exact le_trans hab hbc",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mil-c03s01-imp-trans",
+  "title": "Transitivity of Implication",
+  "description": "Given P → Q and Q → R, prove P → R by introducing and applying.",
+  "leanGoal": "example (P Q R : Prop) (hpq : P → Q) (hqr : Q → R) : P → R",
+  "leanImports": [],
+  "difficulty": 2,
+  "source": "mil",
+  "chapter": "C03S01",
+  "topic": "Implication and the Universal Quantifier",
+  "tags": ["logic", "implication", "intro", "apply"],
+  "allowedTactics": [
+    {
+      "id": "intro",
+      "name": "intro",
+      "description": "Introduce a hypothesis. If the goal is P → Q, intro gives you h : P and changes the goal to Q.",
+      "leanSyntax": "intro",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "apply",
+      "name": "apply",
+      "description": "Apply a hypothesis or lemma to the current goal. If the goal is R and you have hqr : Q → R, apply hqr changes the goal to Q.",
+      "leanSyntax": "apply",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    },
+    {
+      "id": "exact",
+      "name": "exact",
+      "description": "Close a goal by providing exactly the right proof term.",
+      "leanSyntax": "exact",
+      "requiresArgument": true,
+      "argumentType": "hypothesis"
+    }
+  ]
+}

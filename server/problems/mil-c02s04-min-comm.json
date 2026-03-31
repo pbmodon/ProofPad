@@ -1,0 +1,62 @@
+{
+  "id": "mil-c02s04-min-comm",
+  "title": "Commutativity of min",
+  "description": "Prove that min(a, b) = min(b, a) for real numbers.",
+  "leanGoal": "example (a b : ℝ) : min a b = min b a",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 3,
+  "source": "mil",
+  "chapter": "C02S04",
+  "topic": "More on Order and Divisibility",
+  "tags": ["ordering", "min", "antisymmetry"],
+  "allowedTactics": [
+    {
+      "id": "apply-le-antisymm",
+      "name": "apply le_antisymm",
+      "description": "To prove a = b for ordered types, show a ≤ b and b ≤ a.",
+      "leanSyntax": "apply le_antisymm",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "apply-le-min",
+      "name": "apply le_min",
+      "description": "To prove x ≤ min(a, b), show x ≤ a and x ≤ b.",
+      "leanSyntax": "apply le_min",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-min-le-left",
+      "name": "exact min_le_left a b",
+      "description": "The fact that min(a, b) ≤ a.",
+      "leanSyntax": "exact min_le_left a b",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-min-le-right",
+      "name": "exact min_le_right a b",
+      "description": "The fact that min(a, b) ≤ b.",
+      "leanSyntax": "exact min_le_right a b",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-min-le-left-ba",
+      "name": "exact min_le_left b a",
+      "description": "The fact that min(b, a) ≤ b.",
+      "leanSyntax": "exact min_le_left b a",
+      "requiresArgument": false,
+      "argumentType": null
+    },
+    {
+      "id": "exact-min-le-right-ba",
+      "name": "exact min_le_right b a",
+      "description": "The fact that min(b, a) ≤ a.",
+      "leanSyntax": "exact min_le_right b a",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}

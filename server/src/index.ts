@@ -2,6 +2,7 @@ import express from 'express';
 import { createServer } from 'http';
 import { WebSocketServer } from 'ws';
 import { Session } from './relay/session.js';
+import { listProblemSummaries } from './problems/loader.js';
 
 const PORT = parseInt(process.env.PORT || '8080', 10);
 
@@ -11,6 +12,12 @@ app.use(express.json());
 // Health check
 app.get('/health', (_req, res) => {
   res.json({ status: 'ok' });
+});
+
+// Problem catalog
+app.get('/api/problems', (_req, res) => {
+  const summaries = listProblemSummaries();
+  res.json(summaries);
 });
 
 const httpServer = createServer(app);

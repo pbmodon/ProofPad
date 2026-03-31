@@ -1,0 +1,22 @@
+{
+  "id": "mil-c02s01-mul-add-sq",
+  "title": "Square of a Sum",
+  "description": "Prove the identity (a + b) * (a + b) = a * a + 2 * (a * b) + b * b.",
+  "leanGoal": "example (a b : ℝ) : (a + b) * (a + b) = a * a + 2 * (a * b) + b * b",
+  "leanImports": ["Mathlib.Tactic"],
+  "difficulty": 1,
+  "source": "mil",
+  "chapter": "C02S01",
+  "topic": "Calculating",
+  "tags": ["rewriting", "algebra", "quadratic"],
+  "allowedTactics": [
+    {
+      "id": "ring",
+      "name": "ring",
+      "description": "Automatically proves equalities in commutative rings.",
+      "leanSyntax": "ring",
+      "requiresArgument": false,
+      "argumentType": null
+    }
+  ]
+}
